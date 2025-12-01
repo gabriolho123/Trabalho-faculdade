@@ -1,0 +1,139 @@
+/* ---------------------------------------------------- */
+/* Variáveis (Adicionando a cor das estrelas) */
+/* ---------------------------------------------------- */
+:root {
+    --star-color: #ffc107; /* Amarelo/Laranja para estrelas */
+    --green-accent: #388e3c; /* Verde para o botão de envio (assumindo) */
+    --max-width-form: 450px;
+}
+
+/* ---------------------------------------------------- */
+/* Layout Base e Títulos */
+/* ---------------------------------------------------- */
+.rating-container {
+    max-width: var(--max-width-form); 
+    padding: 20px 40px; 
+    text-align: center; /* Centraliza a maioria dos elementos */
+}
+
+/* Ajusta o cabeçalho pequeno com elementos laterais */
+.rating-header {
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.rating-header .page-title-small {
+    flex-grow: 1;
+    text-align: left;
+    margin: 0;
+}
+
+.rating-header .header-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.rating-header .search-icon, .rating-header .profile-icon {
+    font-size: 24px;
+    color: #333;
+}
+
+
+/* Título Principal ('Registre sua Experiência') */
+.main-title-large {
+    font-size: 1.8em; 
+    font-weight: bold;
+    line-height: 1.2;
+    margin-top: 50px; /* Grande margem superior como na imagem */
+    margin-bottom: 5px;
+    color: var(--green-accent); /* Usando o verde para o texto, como na imagem */
+}
+
+.service-name-tag {
+    font-size: 1em;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 30px;
+    display: block;
+}
+
+/* ---------------------------------------------------- */
+/* 🥇 Estrelas de Avaliação */
+/* ---------------------------------------------------- */
+.star-rating-area {
+    margin-bottom: 30px;
+}
+
+.rating-stars {
+    display: inline-flex; /* Centraliza o grupo de estrelas */
+    margin: 10px 0;
+}
+
+.star-icon {
+    font-size: 48px; /* Estrelas grandes */
+    color: var(--star-color); 
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+/* Estilo para estrelas não preenchidas (estado inicial ou mouse-out) */
+.star-icon:not(.filled) {
+    color: #ccc; /* Cor cinza claro */
+}
+
+/* Estilo para estrelas preenchidas (via JS) */
+.star-icon.filled {
+    color: var(--star-color);
+}
+
+/* ---------------------------------------------------- */
+/* 🥈 Área de Comentário */
+/* ---------------------------------------------------- */
+.comment-area {
+    width: 100%;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.comment-area label {
+    display: block;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    padding: 15px;
+    font-size: 1em;
+    line-height: 1.5;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    resize: none; /* Impede que o usuário redimensione */
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+/* ---------------------------------------------------- */
+/* Botão de Envio (usando o estilo 'green-button' já definido) */
+/* ---------------------------------------------------- */
+.submit-rating-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* Estilo do botão verde (já definido em outras telas): */
+/*
+.green-button {
+    background-color: var(--green-accent);
+    color: var(--card-background);
+}
+*/

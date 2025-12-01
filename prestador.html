@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disponibilidade - José Soares</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="app-header">
+        <span class="material-icons menu-icon">menu</span>
+        <div class="header-title-container">
+            <h1>Disponibilidade</h1>
+            <p>do Prestador : <strong>José Soares</strong></p>
+        </div>
+        <a href="home.html" class="footer-link"> 
+            <div class="footer-button">
+                <span class="material-icons">home</span>
+                <span>Home</span>
+        <span class="material-icons profile-icon">account_circle</span>
+    </header>
+
+    <main class="content-container">
+        
+        <section class="card service-section">
+            <h2 class="card-title underline">Pintar Muro</h2>
+            <p>Dias Disponíveis:</p>
+            <ul class="available-dates" id="availableDates">
+                <li class="date-item selected" data-date="23/09">23/09</li>
+                <li class="date-item" data-date="24/09">24/09</li>
+                <li class="date-item" data-date="07/10">07/10</li>
+                <li class="date-item" data-date="10/10">10/10</li>
+            </ul>
+        </section>
+
+        <section class="card time-section">
+            <p>Data: <span id="selectedDateDisplay">23/09</span></p>
+            <h2 class="card-title green-title">Horarios</h2>
+            <p>Horarios Disponíveis:</p>
+            <ul class="available-times" id="availableTimes">
+                <li class="time-item">14:00</li>
+                <li class="time-item">17:00</li>
+                <li class="time-item">18:00</li>
+            </ul>
+        </section>
+        
+    </main>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

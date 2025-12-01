@@ -1,0 +1,128 @@
+
+:root {
+    
+    --green-accent: #388e3c; 
+    --highlight-bg: #e5f4e5; }
+
+
+
+.profile-container {
+    max-width: 450px; /* Mantém o layout mais estreito */
+    padding: 20px;
+    display: flex; /* Para gerenciar o layout vertical */
+    flex-direction: column;
+}
+
+/* ---------------------------------------------------- */
+/* Header do Perfil (Manter centralizado) */
+/* ---------------------------------------------------- */
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+
+/* ---------------------------------------------------- */
+/* Detalhes do Perfil (Novo Estilo de Card) */
+/* ---------------------------------------------------- */
+.profile-details {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: var(--card-background);
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.section-subtitle {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.details-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.detail-label {
+    font-weight: 400;
+    color: #777;
+}
+
+.detail-value {
+    font-weight: 500;
+}
+
+/* Estilo para links de contato (Telefone/Email) */
+.contact-link {
+    color: var(--text-color); /* Mantém preto para não parecer um link azul padrão */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+/* 🚀 Destaque do Serviço Principal (NOVO) */
+.detail-highlight {
+    background-color: var(--highlight-bg); 
+    padding: 10px 15px;
+    margin: -20px -20px 20px -20px; /* Estende para as bordas do card */
+    border-radius: 8px 8px 0 0;
+    justify-content: space-around;
+}
+
+.detail-highlight .detail-label {
+    font-weight: bold;
+    color: var(--green-accent);
+}
+.detail-highlight .detail-value {
+    font-weight: bold;
+    color: var(--green-accent);
+}
+
+
+/* Seção Sobre (Apenas para garantir margem correta) */
+.about-section {
+    margin-top: 0;
+}
+
+.detail-about {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ---------------------------------------------------- */
+/* Botão de Ação (Fundo) */
+/* ---------------------------------------------------- */
+.action-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.2s;
+}
+
+.green-button {
+    background-color: var(--green-accent);
+    color: var(--card-background); /* Texto branco */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.green-button:hover {
+    background-color: #2e7d32;
+}

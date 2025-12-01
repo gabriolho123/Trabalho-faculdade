@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Serviço</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="app-header-simple rating-header">
+        <h1 class="page-title-small">AVALIAÇÃO DE SERVIÇO</h1>
+        <div class="header-actions">
+            <span class="material-icons search-icon">search</span>
+            <span class="material-icons profile-icon">person</span>
+        </div>
+    </header>
+
+    <main class="content-container rating-container">
+        
+        <form class="rating-form">
+            
+            <h2 class="main-title-large">Registre sua Experiência</h2>
+            
+            <p class="service-name-tag">FAXINA</p>
+            
+            <section class="star-rating-area">
+                <div class="rating-stars" id="ratingStars">
+                    <span class="star-icon material-icons" data-rating="1">star</span>
+                    <span class="star-icon material-icons" data-rating="2">star</span>
+                    <span class="star-icon material-icons" data-rating="3">star</span>
+                    <span class="star-icon material-icons" data-rating="4">star</span>
+                    <span class="star-icon material-icons" data-rating="5">star</span>
+                </div>
+                <input type="hidden" name="avaliacao" id="avaliacaoInput" value="5">
+            </section>
+            
+            <div class="comment-area">
+                <label for="comentario">Deixa um comentário...</label>
+                <textarea id="comentario" name="comentario" rows="8" placeholder="Escreva sua experiência aqui..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-rating-button green-button">
+                Enviar Avaliação
+            </button>
+            
+        </form>
+        
+    </main>
+    
+    </body>
+</html>

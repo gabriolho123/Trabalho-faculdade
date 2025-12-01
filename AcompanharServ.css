@@ -1,0 +1,154 @@
+/* ---------------------------------------------------- */
+/* Variáveis (Adicionando a cor do Status) */
+/* ---------------------------------------------------- */
+:root {
+    --status-active-color: #3f51b5; /* Azul do slider/botão da localização */
+    --status-inactive-color: #ccc;
+    --cancel-button-bg: #e0e0e0;
+}
+
+/* ---------------------------------------------------- */
+/* Layout Base e Títulos */
+/* ---------------------------------------------------- */
+.track-service-container {
+    max-width: 450px; 
+    padding: 20px 40px; 
+}
+
+/* Ajusta o cabeçalho menor ('Track Service') */
+.page-title-small {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin: 0;
+    margin-left: 15px;
+}
+
+/* Título Principal ('Domestic Task') */
+.main-title {
+    font-size: 2.2em; 
+    font-weight: bold;
+    text-align: left;
+    line-height: 1.1;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+/* ---------------------------------------------------- */
+/* Ilustração (Mantendo o estilo da tela anterior) */
+/* ---------------------------------------------------- */
+.illustration-container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.request-illustration {
+    max-width: 80%;
+    height: auto;
+}
+
+/* ---------------------------------------------------- */
+/* 🥇 Status Tracker (Process Flow) */
+/* ---------------------------------------------------- */
+.status-tracker {
+    width: 100%;
+    padding: 20px 0;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.status-line {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding-bottom: 25px;
+}
+
+/* A Linha Horizontal */
+.status-line::before {
+    content: '';
+    position: absolute;
+    top: 5px; /* Alinha com o centro dos pontos */
+    left: 0;
+    right: 0;
+    height: 4px;
+    background-color: var(--status-inactive-color);
+    z-index: 1; /* Coloca a linha atrás dos pontos */
+}
+
+/* Estilo para a Linha de progresso (Dinâmico) */
+.status-line::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 0;
+    /* Largura será ajustada via JS/Classes */
+    width: 50%; /* Exemplo: 50% de progresso (até 'In Progress') */
+    height: 4px;
+    background-color: var(--status-active-color);
+    z-index: 2; /* Coloca o progresso na frente da linha inativa */
+    transition: width 0.4s;
+}
+
+
+/* Estilo de cada Etapa (Passo) */
+.status-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 3; /* Coloca o ponto na frente das linhas */
+    flex: 1; /* Garante que ocupe o espaço */
+}
+
+/* O Ponto (Círculo) */
+.status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--status-inactive-color);
+    margin-bottom: 8px;
+    border: 2px solid var(--card-background); /* Borda branca para destacar o ponto da linha */
+    box-sizing: content-box;
+}
+
+/* O Rótulo (Texto) */
+.status-label {
+    font-size: 0.9em;
+    color: var(--status-inactive-color);
+    text-align: center;
+}
+
+/* Estilo para Status ATIVOS/COMPLETOS */
+.status-step.active .status-dot,
+.status-step.completed .status-dot {
+    background-color: var(--status-active-color);
+}
+
+.status-step.active .status-label,
+.status-step.completed .status-label {
+    color: var(--status-active-color);
+    font-weight: bold;
+}
+
+
+/* ---------------------------------------------------- */
+/* Botão Cancelar */
+/* ---------------------------------------------------- */
+.cancel-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    
+    background-color: var(--cancel-button-bg);
+    color: var(--submit-button-text); /* Cor cinza mais escura */
+    
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cancel-button:hover {
+    background-color: #d0d0d0;
+}

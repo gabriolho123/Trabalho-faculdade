@@ -1,0 +1,99 @@
+/* ---------------------------------------------------- */
+/* Variáveis (Certifique-se de que estão no início do seu style.css) */
+/* ---------------------------------------------------- */
+:root {
+    /* Usando cinza claro para o botão, como na imagem */
+    --submit-button-bg: #e0e0e0;
+    --submit-button-text: #888;
+    --max-width-form: 400px;
+}
+
+/* ---------------------------------------------------- */
+/* Layout Base e Container */
+/* ---------------------------------------------------- */
+.request-container {
+    max-width: var(--max-width-form); /* Layout mais estreito para o formulário */
+    padding: 20px 40px; 
+}
+
+/* Ajusta o título para o visual da imagem */
+.page-title {
+    font-size: 2em; /* Tamanho maior */
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+/* ---------------------------------------------------- */
+/* Ilustração */
+/* ---------------------------------------------------- */
+.illustration-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.request-illustration {
+    max-width: 70%;
+    height: auto;
+}
+
+/* ---------------------------------------------------- */
+/* Grupos de Campo (Label + Input) */
+/* ---------------------------------------------------- */
+.input-field-group {
+    margin-bottom: 20px;
+}
+
+.input-field-group label {
+    display: block;
+    font-size: 1em;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.input-text {
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 1.1em;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: var(--card-background);
+}
+
+/* ---------------------------------------------------- */
+/* Data e Horário (Duas Colunas) */
+/* ---------------------------------------------------- */
+.date-time-group {
+    display: flex;
+    gap: 15px;
+}
+
+.date-time-group .input-field-group {
+    flex-grow: 1;
+    width: 50%; /* Garante que dividam o espaço */
+}
+
+/* ---------------------------------------------------- */
+/* Botão Solicitar */
+/* ---------------------------------------------------- */
+.request-submit-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    
+    background-color: var(--submit-button-bg);
+    color: var(--submit-button-text);
+    
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.request-submit-button:hover {
+    background-color: #d0d0d0;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Serviço</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="SolicitarServico.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="app-header-simple">
+        <h1 class="page-title">Solicitar Serviço</h1>
+    </header>
+
+    <main class="content-container request-container">
+        
+        <form class="service-request-form">
+            
+            <div class="illustration-container">
+                <img src="/download.jpg" alt="Ilustração de profissional de limpeza com vassoura e spray" class="request-illustration">
+            </div>
+
+            <div class="input-field-group">
+                <label for="tipoServico">Tipo de Serviço</label>
+                <input type="text" id="tipoServico" name="tipoServico" value="Faxina" readonly class="input-text">
+            </div>
+
+            <div class="date-time-group">
+                <div class="input-field-group">
+                    <label for="dataServico">Data</label>
+                    <input type="date" id="dataServico" name="dataServico" value="2024-04-24" class="input-text">
+                </div>
+                <div class="input-field-group">
+                    <label for="horaServico">Horário</label>
+                    <input type="time" id="horaServico" name="horaServico" value="14:00" class="input-text">
+                </div>
+            </div>
+
+            <div class="input-field-group">
+                <label for="enderecoServico">Endereço</label>
+                <input type="text" id="enderecoServico" name="enderecoServico" value="Rua Exemplo, 123" class="input-text">
+            </div>
+            
+            <button type="submit" class="request-submit-button">
+                Solicitar
+            </button>
+            
+        </form>
+        
+    </main>
+    
+</body>
+</html>

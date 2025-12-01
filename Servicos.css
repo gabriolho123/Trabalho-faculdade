@@ -1,0 +1,138 @@
+/* Definição de Cores (usando o padrão do projeto e adicionando o vermelho) */
+:root {
+    --background-app: #ffffff; /* Fundo branco para esta tela */
+    --text-color: #333;
+    --card-background: #ffffff;
+    --red-accent: #e53935; /* Vermelho forte para seleção e botão principal */
+    --border-color: #ddd;
+    --max-width-desktop: 500px; /* Mantém uma largura mais estreita, como um filtro */
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: var(--background-app);
+    color: var(--text-color);
+    min-height: 100vh;
+    padding: 0;
+}
+
+/* ---------------------------------------------------- */
+/* Cabeçalho Simples (Serviço) */
+/* ---------------------------------------------------- */
+.app-header-simple {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.back-arrow {
+    font-size: 28px;
+    color: #333;
+    cursor: pointer;
+}
+
+.page-title {
+    font-size: 1.6em;
+    font-weight: bold;
+    margin: 0;
+    margin-left: 20px;
+}
+
+/* ---------------------------------------------------- */
+/* Container Principal (Main) */
+/* ---------------------------------------------------- */
+.content-container {
+    padding: 20px;
+    margin: 0 auto;
+    width: 100%;
+    max-width: var(--max-width-desktop);
+    box-sizing: border-box;
+    flex-grow: 1; /* Permite que o conteúdo empurre o botão Aplicar para baixo */
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------------------------------------------------- */
+/* Lista de Opções de Serviço */
+/* ---------------------------------------------------- */
+.service-options-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0; /* Espaço abaixo da lista */
+}
+
+.option-item {
+    margin-bottom: 15px; /* Espaço entre os botões */
+}
+
+/* Estilo do Botão Padrão (Branco com borda sutil) */
+.service-button {
+    width: 100%;
+    padding: 15px 20px;
+    background-color: var(--card-background);
+    color: var(--text-color);
+    font-size: 1.1em;
+    font-weight: 500;
+    text-align: left;
+    
+    /* Estilos do Card */
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+/* Estilo do Botão Selecionado (FAXINA) */
+.service-button.selected {
+    background-color: var(--red-accent);
+    color: var(--card-background); /* Texto branco */
+    border-color: var(--red-accent);
+}
+
+.service-button:hover:not(.selected) {
+    background-color: #f8f8f8;
+}
+
+/* ---------------------------------------------------- */
+/* Botão Aplicar (Rodapé/Fundo) */
+/* ---------------------------------------------------- */
+.apply-button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--red-accent);
+    color: var(--card-background);
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: auto; /* Empurra o botão para a parte inferior do content-container */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.apply-button:hover {
+    background-color: #d32f2f;
+}
+
+/* ---------------------------------------------------- */
+/* Responsividade (Garante que o botão Aplicar fique visível) */
+/* ---------------------------------------------------- */
+@media (max-width: 500px) {
+    /* Em telas pequenas, o botão Aplicar deve estar no rodapé visualmente */
+    .content-container {
+        padding-bottom: 90px; /* Espaço extra para o botão fixo */
+        min-height: calc(100vh - 58px); /* Garante que o conteúdo role */
+    }
+
+    .apply-button {
+        position: fixed;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        max-width: calc(100% - 40px); /* Garante margem nas laterais */
+        z-index: 100;
+    }
+}

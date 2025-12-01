@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtrar por Localização</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Localizacao.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="app-header-simple">
+        <span class="material-icons back-arrow">arrow_back</span>
+        <h1 class="page-title">Filtrar por Localização</h1>
+    </header>
+
+    <main class="content-container">
+        
+        <form class="location-filter-form">
+            
+            <div class="input-group address-input-group">
+                <span class="material-icons location-icon">place</span>
+                <input type="text" 
+                       placeholder="Digite o endereço" 
+                       class="address-input" 
+                       aria-label="Digite o endereço de busca">
+            </div>
+
+            <div class="range-group">
+                <div class="range-labels">
+                    <label for="distance-range" class="range-label">Raio</label>
+                    <span id="range-value" class="range-value">10 km</span>
+                </div>
+                
+                <input type="range" 
+                       id="distance-range" 
+                       name="distance" 
+                       min="1" 
+                       max="50" 
+                       value="10" 
+                       step="1" 
+                       class="range-slider">
+            </div>
+
+            <button type="submit" class="apply-button location-apply-button">
+                APLICAR
+            </button>
+            
+        </form>
+        
+    </main>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const rangeSlider = document.getElementById('distance-range');
+            const rangeValueDisplay = document.getElementById('range-value');
+            
+            rangeSlider.addEventListener('input', (e) => {
+                rangeValueDisplay.textContent = `${e.target.value} km`;
+            });
+        });
+    </script>
+</body>
+</html>

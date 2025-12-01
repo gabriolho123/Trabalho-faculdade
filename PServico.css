@@ -1,0 +1,140 @@
+:root {
+    /* Cores base do projeto anterior */
+    --background-app: #f4fff4; 
+    --text-color: #333;
+    --card-background: #ffffff;
+    --green-accent: #388e3c; 
+    --border-color: #eee;
+    --max-width-desktop: 800px; 
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: var(--card-background); /* Fundo branco ou muito claro, como na imagem */
+    color: var(--text-color);
+    min-height: 100vh;
+    padding: 0;
+    margin-top: 30px;
+    margin-left: 5px;
+}
+
+/* ---------------------------------------------------- */
+/* Container Principal (Content) */
+/* ---------------------------------------------------- */
+.content-container {
+    /* Adicione um container para centralizar e limitar a largura em telas grandes */
+    padding: 20px;
+    margin: 0 auto;
+    width: 100%;
+    max-width: var(--max-width-desktop);
+    box-sizing: border-box;
+}
+
+/* ---------------------------------------------------- */
+/* Cabeçalho (Título da Página) */
+/* ---------------------------------------------------- */
+h1 {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-top: 0;
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    padding: 0 20px; /* Garante que o título não cole nas bordas */
+}
+
+/* Estilo para a tag <strong> dentro do H1 "Serviços Sugeridos" */
+h1 strong {
+    font-size: 1.4em;
+    display: block; /* Para garantir que ocupa a linha toda */
+    margin-top: 30px;
+    margin-bottom: 10px;
+    padding: 0 20px;
+}
+
+/* ---------------------------------------------------- */
+/* Barra de Busca (Adaptada ao seu HTML) */
+/* ---------------------------------------------------- */
+.search-bar-container {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0; /* Fundo cinza claro */
+    border-radius: 10px; /* Cantos arredondados */
+    padding: 8px 15px;
+    margin: 0 20px 25px 20px; /* Adiciona margem lateral e inferior */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+}
+
+.search-icon {
+    /* O seu HTML usa o texto 'Pesquisar:' aqui, não um ícone. Ajustando o estilo: */
+    font-size: 1em; /* Tamanho razoável para texto */
+    color: #666; 
+    margin-right: 10px;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    outline: none; 
+    background: transparent; 
+    font-size: 1em;
+    color: var(--text-color);
+}
+
+/* ---------------------------------------------------- */
+/* Lista de Categorias Sugeridas (Cards) */
+/* ---------------------------------------------------- */
+
+.service-categories-section {
+    padding: 0 20px; /* Adiciona padding lateral para alinhar com a busca */
+}
+
+.service-categories-list {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.category-item {
+    margin-bottom: 15px; 
+}
+
+.category-link {
+    display: block; 
+    text-decoration: none; 
+    
+    background-color: var(--card-background); 
+    color: var(--text-color);
+    font-size: 1.1em;
+    font-weight: 500;
+    
+    padding: 20px;
+    border-radius: 8px; 
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); 
+    border: 1px solid #eee; /* Borda leve como na imagem */
+    
+    transition: background-color 0.2s;
+}
+
+.category-link:hover {
+    background-color: #f7f7f7;
+}
+
+/* ---------------------------------------------------- */
+/* RESPONSIVIDADE (Ajusta margens em telas maiores) */
+/* ---------------------------------------------------- */
+@media (min-width: 600px) {
+    /* Centraliza o conteúdo principal em telas maiores */
+    h1, h1 strong {
+        padding: 0; /* Remove o padding lateral pois o content-container já tem padding */
+    }
+    
+    .search-bar-container {
+        margin: 0 0 25px 0;
+    }
+
+    .service-categories-section {
+        padding: 0;
+    }
+}
